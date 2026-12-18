@@ -1,6 +1,5 @@
+import type { OperationsLog } from '@art-lib/operations';
 import { vi } from 'vitest';
-
-import type { OperationsLog } from '../../../log/types.js';
 
 /** @mocks the operations log API */
 export function createOperationsLogMock(): OperationsLog {

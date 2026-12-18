@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## Unreleased
+
+### Changed
+
+- **Test helpers** – Import log and model types from the public `@art-lib/operations` surface instead of unpublished `src/` paths; published under `./test-helpers/*` instead of `./test/helpers/*`.
+- Use `@art-lib/logger` 0.0.5.
+
 ## 0.0.3
 
 ### Added

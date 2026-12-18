@@ -1,4 +1,4 @@
-import type { OperationFailure } from '../../../model/types.js';
+import type { OperationFailure } from '@art-lib/operations';
 
 import type { OperationFixtureData } from './types.js';
 

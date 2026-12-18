@@ -1,4 +1,4 @@
-import { createLoggerMock } from '@art-lib/logger/test/helpers/logger/createLoggerMock';
+import { createLoggerMock } from '@art-lib/logger/test-helpers/logger/createLoggerMock.js';
 import { describe, expect, it } from 'vitest';
 
 import { makeFailureOperationFixture } from '../test/helpers/model/makeFailureOperationFixture.js';

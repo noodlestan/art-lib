@@ -44,6 +44,7 @@
 **Files:**
 
 - `dist`
+- `src/test/helpers`
 - `README.md`
 - `LICENSE-MIT`
 - `CHANGELOG.md`
