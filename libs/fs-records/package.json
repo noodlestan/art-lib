@@ -1,6 +1,6 @@
 {
   "name": "@art-lib/fs-records",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "description": "Generic Art MD record read/write modules for CLIs.",
   "keywords": [
     "library",
@@ -56,7 +56,7 @@
     "ci": "npm run build && npm run lint && npm run test:ci"
   },
   "dependencies": {
-    "@art-md/primitives": "0.0.6"
+    "@art-md/primitives": "0.0.9"
   },
   "devDependencies": {}
 }

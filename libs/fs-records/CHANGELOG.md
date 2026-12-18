@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Unreleased
+
+### Changed
+
+- **Update dependencies** - `@art-md/primitives@0.0.9`
+
 ## 0.0.4
 
 ### Changed
