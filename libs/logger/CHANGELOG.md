@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Unreleased
+
+### Changed
+
+- **Test helper** – `createLoggerMock` now imports `LoggerAPI` from the public `@art-lib/logger` surface; published under `./test-helpers/*` instead of `./test/helpers/*`.
+
 ## 0.0.4
 
 ### Tested

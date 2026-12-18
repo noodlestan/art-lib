@@ -1,6 +1,6 @@
 {
   "name": "@art-lib/logger",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "description": "Create and log messages with a buffering logger: quiet and verbose output modes, an injected formatter, and an injectable log writer.",
   "keywords": [
     "library",
@@ -37,7 +37,9 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.mjs"
     },
-    "./test/helpers/*": "./src/test/helpers/*.ts"
+    "./test-helpers/*": {
+      "import": "./src/test/helpers/*"
+    }
   },
   "scripts": {
     "dev": "esbuild-cli-watch",
@@ -48,7 +50,7 @@
     "test": "vitest run",
     "test:ci": "vitest run --coverage",
     "test:watch": "vitest",
-    "ci": "npm run lint && npm run build && npm run test:ci"
+    "ci": "npm run build && npm run lint && npm run test:ci"
   },
   "devDependencies": {
     "vitest": "5.0.5"
