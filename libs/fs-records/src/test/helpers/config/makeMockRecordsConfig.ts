@@ -1,4 +1,4 @@
-import type { FSRecordsPattern } from '../../../files/types.js';
+import type { FSRecordsPattern } from '@art-lib/fs-records';
 
 export function makeMockRecordsConfig(custom?: Partial<FSRecordsPattern>): FSRecordsPattern[] {
 	return [

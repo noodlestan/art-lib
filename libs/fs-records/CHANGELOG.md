@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Unreleased
+
+### Changed
+
+- **Test helpers** – Publish `src/test/helpers` (the `./test-helpers/*` export target was missing from the tarball) and import `FSRecordsPattern` from the public `@art-lib/fs-records` surface.
+
 ## 0.0.3
 
 ### Changed

@@ -1,6 +1,6 @@
 {
   "name": "@art-lib/fs-records",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "description": "Generic Art MD record read/write modules for CLIs.",
   "keywords": [
     "library",
@@ -25,6 +25,7 @@
   },
   "files": [
     "dist",
+    "src/test/helpers",
     "README.md",
     "LICENSE-MIT",
     "CHANGELOG.md"
@@ -52,7 +53,7 @@
     "test": "vitest run",
     "test:ci": "vitest run --coverage",
     "test:watch": "vitest",
-    "ci": "npm run lint && npm run build && npm run test:ci"
+    "ci": "npm run build && npm run lint && npm run test:ci"
   },
   "dependencies": {
     "@art-md/primitives": "0.0.6"
