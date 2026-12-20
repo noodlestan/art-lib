@@ -55,6 +55,8 @@ This package is meant for use in Node.js environments. The entry point is built 
 - **$** `npm run test` — Run tests
 - **$** `npm run ci` — Run CI pipeline
 
-## Copyright (c) 2026 [Noodlestan](https://noodlestan.org/).
+## License
 
-Published under a [MIT license](https://noodlestan.mit-license.org/).
+Copyright (c) 2026 [Noodlestan](https://noodlestan.org/).
+
+Published under an [MIT license](https://noodlestan.mit-license.org/).

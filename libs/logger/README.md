@@ -54,6 +54,8 @@ Available scripts:
 - `npm run test` — Run tests
 - `npm run ci` — Run the CI pipeline
 
-## Copyright (c) 2026 [Noodlestan](https://noodlestan.org/).
+## License
 
-Published under the [MIT licence](https://noodlestan.mit-license.org/).
+Copyright (c) 2026 [Noodlestan](https://noodlestan.org/).
+
+Published under an [MIT license](https://noodlestan.mit-license.org/).
