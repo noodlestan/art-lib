@@ -1,12 +1,12 @@
 {
   "name": "noodlestan/art-lib",
   "version": "0.0.1",
-  "description": "Shared libraries and tools for building CLIs and Tools.",
+  "description": "Monorepo containing the Art Lib shared libraries and tools, and their backlogs.",
   "keywords": [
     "art",
     "terminal-apps"
   ],
-  "author": "Noodlestan",
+  "author": "Noodlestan Collective",
   "license": "MIT",
   "repository": {
     "type": "git",
