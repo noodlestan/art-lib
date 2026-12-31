@@ -38,4 +38,4 @@ Planned package: `@art-lib/config`
 WIP - track progress at:
 
 - `$ART_WORKS/cli/work/src/config`
-- `$ART_WORKS/_backlog/{dir}/plan-add-config-cache/plan.md`
+- `checkouts/artificials/plan/art-works/cli/workspace/_backlog/{dir}/plan-add-config-cache/plan.md`
